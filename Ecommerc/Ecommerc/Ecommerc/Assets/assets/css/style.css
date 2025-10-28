@@ -1,0 +1,55 @@
+* {
+  font-family: 'Roboto', 'Times New Roman', Times, serif;
+}
+
+/* Header section background */
+
+
+/* Navbar background */
+.navbar {
+  background-color: transparent !important; /* Keep navbar transparent if section has background */
+}
+
+/* Navbar brand/logo */
+.navbar-brand img {
+  border-radius: 8px;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+/* Navbar links */
+.navbar-nav .nav-link {
+  color: rgb(210, 31, 31) !important;
+  font-weight: 500;
+  margin-right: 15px;
+  transition: color 0.3s;
+}
+
+.navbar-nav .nav-link:hover {
+  color: #ffd700 !important; /* Golden highlight on hover */
+}
+
+/* Active link */
+.navbar-nav .nav-item.active .nav-link {
+  color: #ffd700 !important;
+  font-weight: bold;
+}
+
+/* Search button */
+.search .btn-outline-primary {
+  border-color: #bd2a2a;
+  color: #901c1c;
+}
+
+.search .btn-outline-primary:hover {
+  background-color: #ffffff;
+  color:rgb(49, 49, 238) ;
+}
+
+/* Cart icon */
+.cart a {
+  color: #8b1717;
+  position: relative;
+}
+.cart a:hover {
+  color:rgb(49, 49, 238) ;
+}
